@@ -1,0 +1,24 @@
+:root { --tinta:#173b36; --utama:#0f6b5c; --latar:#eef6f3; --kuning:#ffd45c; --merah:#b3261e; }
+* { box-sizing: border-box; }
+body { margin:0; font:16px/1.5 "Trebuchet MS", "Segoe UI", sans-serif; background:var(--latar); color:var(--tinta); }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; padding:14px 20px; background:var(--utama); color:#fff; }
+nav a { color:#fff; margin-right:4px; padding:6px 10px; text-decoration:none; border-radius:6px; }
+nav a[aria-current] { background:var(--kuning); color:var(--tinta); }
+main { max-width:760px; margin:auto; padding:20px; }
+.gulir { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; background:#fff; }
+th, td { padding:10px; text-align:left; border-bottom:1px solid #d5e5e0; }
+.angka { text-align:right; white-space:nowrap; }
+.pemasukan { color:var(--utama); }
+.pengeluaran, .error { color:var(--merah); }
+.isian { display:grid; gap:6px; max-width:420px; }
+label { display:grid; gap:4px; margin-top:8px; }
+input, select { width:100%; padding:10px; font:inherit; border:1px solid #9bbcb3; border-radius:6px; }
+button { padding:10px 16px; font:inherit; border:0; border-radius:6px; background:var(--utama); color:#fff; cursor:pointer; margin-top:10px; }
+button.hapus { background:var(--merah); margin:0; padding:5px 10px; }
+.pesan { padding:10px 14px; background:#d3f0e3; border-radius:6px; }
+.pesan.gagal { background:#fde3e1; }
+.jatah { background:var(--kuning); padding:20px; border-radius:14px; margin-bottom:16px; }
+.jatah p { margin:0; }
+.jatah b { font-size:clamp(2.2rem, 10vw, 4rem); line-height:1.2; }
+progress { width:100%; accent-color:var(--utama); }
